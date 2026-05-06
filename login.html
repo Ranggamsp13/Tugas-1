@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-login">
+    
+    <div class="header-log">
+      <h1>Selamat Datang di Aplikasi SITTA</h1>
+    </div>
+
+    <div class="login-container">
+      <h2>Login</h2>
+
+      <div class="input-group">
+        <input type="email" id="email" placeholder="Email">
+      </div>
+
+      <div class="input-group">
+        <input type="password" id="password" placeholder="Password">
+      </div>
+
+      <button onclick="login()" class="btn-login">Login</button>
+
+      <div class="link">
+        <a href="" onclick="lupaPassword(); return false;">Lupa Password?</a>
+      </div>
+
+      <div class="link">
+        <p>Belum punya akun? <a href="" onclick="register(); return false;">Daftar</a></p>
+      </div>
+    </div>
+
+  </div>
+<!-- Popup -->
+<div id="popup" class="popup">
+    <div class="popup-content">
+      <p id="popup-message"></p>
+      <button onclick="closePopup()">OK</button>
+    </div>
+  </div>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+
+</div>
+</body>
+</html>
